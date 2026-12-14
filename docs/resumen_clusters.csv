@@ -1,0 +1,4 @@
+cluster_kmeans,demanda_media_dia,prop_pico_am,prop_pico_pm,ratio_fin_semana,transbordo,frecuencia_buses_hora,distancia_centro_km,ocupacion_media,n_estaciones
+0,22149.18,0.14,0.34,0.45,0.71,36.66,2.84,0.68,31
+1,7829.69,0.23,0.22,0.64,0.12,20.4,12.1,0.39,59
+2,36302.94,0.38,0.14,0.53,0.87,43.03,13.55,0.86,30
